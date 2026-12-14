@@ -148,7 +148,7 @@ jobs:
 
       # ── Cypress e2e tests ───────────────────────────────────
       - name: E2E tests (Cypress)
-        uses: cypress-io/github-action@18016a55674bd02cabf197de5762a1710cb5577c # v7.4.9
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           # Don't install — we already ran npm ci above
           install: false
